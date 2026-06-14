@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+qdrant_data/
+
+documents_export.json
+
+*.pdf
+
+.env
+
+.venv/
+venv/
