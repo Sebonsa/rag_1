@@ -4,13 +4,13 @@ from qdrant_client.models import VectorParams, Distance
 client = QdrantClient(path="./qdrant_data")
 
 client.create_collection(
-    collection_name="documents",
+    collection_name="topic_chunks",
     vectors_config=VectorParams(
         size=384,
         distance=Distance.COSINE
     )
 )
 
-print("documents collection created")
+print("topic_chunks collection created")
 
 client.close()

@@ -8,7 +8,7 @@ model = SentenceTransformer(
 
 client = QdrantClient(path="./qdrant_data")
 
-query = "What is the mission?"
+query = "Wwho is owner of enterprize"
 
 query_vector = model.encode(query).tolist()
 
